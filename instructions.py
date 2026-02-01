@@ -1,2 +1,2 @@
 # This is where operation instructions will be stored!
-# CSP-11 Edit Profile Information
+# CSP-12 Profile Privacy Settings
